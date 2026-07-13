@@ -1,0 +1,32 @@
+/* /Layout/MainLayout.razor.rz.scp.css */
+.app-shell[b-duxhh2ccrl] {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-header[b-duxhh2ccrl] {
+    border-bottom: 1px solid #d6d5d5;
+    background-color: #f8f9fa;
+    padding: 0.75rem 1rem;
+}
+
+.app-main[b-duxhh2ccrl] {
+    flex: 1;
+    padding: 1rem;
+}
+/* /Layout/NavMenu.razor.rz.scp.css */
+.nav-root[b-i7yws8u82k] {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.app-title[b-i7yws8u82k] {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.nav-link[b-i7yws8u82k] {
+    text-decoration: none;
+}
